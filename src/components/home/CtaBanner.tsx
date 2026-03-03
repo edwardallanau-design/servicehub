@@ -24,10 +24,10 @@ export function CtaBanner() {
               className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-5 max-w-2xl mx-auto"
               style={{ fontFamily: 'var(--font-display)' }}
             >
-              Let's turn your idea into a <span className="text-gradient">digital reality.</span>
+              Let&apos;s turn your idea into a <span className="text-gradient">digital reality.</span>
             </h2>
             <p className="text-[var(--color-muted)] mb-8 max-w-xl mx-auto leading-relaxed">
-              Whether you need a new website, a digital upgrade, or a custom app — we're here to help you build something great.
+              Whether you need a new website, a digital upgrade, or a custom app — we&apos;re here to help you build something great.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Button asChild size="lg" className="glow-primary">

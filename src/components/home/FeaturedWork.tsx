@@ -17,7 +17,7 @@ export function FeaturedWork({ projects }: FeaturedWorkProps) {
         <div className="max-w-2xl mb-12">
           <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-3">Our work</p>
           <h2 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-4" style={{ fontFamily: 'var(--font-display)' }}>
-            Projects we're <span className="text-gradient">proud of.</span>
+            Projects we&apos;re <span className="text-gradient">proud of.</span>
           </h2>
           <p className="text-[var(--color-muted)] leading-relaxed">
             A selection of recent work across industries — websites, apps, and digital experiences.

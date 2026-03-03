@@ -52,7 +52,7 @@ export default async function AboutPage() {
           <div className="container-site max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-4">Our mission</p>
             <blockquote className="border-l-2 border-[var(--color-primary)] pl-6 text-xl text-[var(--color-foreground)] leading-relaxed font-medium" style={{ fontFamily: 'var(--font-display)' }}>
-              "{page.mission}"
+              &ldquo;{page.mission}&rdquo;
             </blockquote>
           </div>
         </section>
