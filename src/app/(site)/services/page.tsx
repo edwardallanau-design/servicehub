@@ -32,22 +32,22 @@ export default async function ServicesPage() {
   return (
     <>
       {/* Page header */}
-      <section className="section-padding bg-[var(--color-surface)]">
+      <section className="section-padding bg-(--color-surface)">
         <div className="container-site max-w-3xl">
           {page?.eyebrow && (
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-4">{page.eyebrow}</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-(--color-accent) mb-4">{page.eyebrow}</p>
           )}
-          <h1 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-4" style={{ fontFamily: 'var(--font-display)' }}>
+          <h1 className="text-[length:var(--text-display)] font-bold text-(--color-foreground) mb-4" style={{ fontFamily: 'var(--font-display)' }}>
             {page?.heading ?? 'Our Services'}
           </h1>
           {page?.subheading && (
-            <p className="text-lg text-[var(--color-muted)] leading-relaxed">{page.subheading}</p>
+            <p className="text-lg text-(--color-muted) leading-relaxed">{page.subheading}</p>
           )}
         </div>
       </section>
 
       {/* Services grid */}
-      <section className="section-padding bg-[var(--color-background)]">
+      <section className="section-padding bg-(--color-background)">
         <div className="container-site">
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (

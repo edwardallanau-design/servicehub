@@ -54,18 +54,18 @@ export default async function ProjectPage({ params }: PageProps) {
   return (
     <article>
       {/* Hero */}
-      <section className="section-padding bg-[var(--color-surface)]">
+      <section className="section-padding bg-(--color-surface)">
         <div className="container-site max-w-4xl">
-          <Link href="/work" className="inline-flex items-center gap-2 text-sm text-[var(--color-muted)] hover:text-[var(--color-foreground)] transition-colors mb-8">
+          <Link href="/work" className="inline-flex items-center gap-2 text-sm text-(--color-muted) hover:text-(--color-foreground) transition-colors mb-8">
             <ArrowLeft size={14} /> Back to Work
           </Link>
 
-          <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-primary)] mb-3">{project.client}</p>
-          <h1 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-4" style={{ fontFamily: 'var(--font-display)' }}>
+          <p className="text-xs font-bold uppercase tracking-widest text-(--color-primary) mb-3">{project.client}</p>
+          <h1 className="text-[length:var(--text-display)] font-bold text-(--color-foreground) mb-4" style={{ fontFamily: 'var(--font-display)' }}>
             {project.title}
           </h1>
           {project.tagline && (
-            <p className="text-lg text-[var(--color-muted)] mb-6">{project.tagline}</p>
+            <p className="text-lg text-(--color-muted) mb-6">{project.tagline}</p>
           )}
 
           {/* Tags */}
@@ -88,17 +88,17 @@ export default async function ProjectPage({ params }: PageProps) {
 
       {/* Cover image */}
       {coverUrl && (
-        <div className="relative h-[480px] overflow-hidden bg-[var(--color-surface-raised)]">
+        <div className="relative h-[480px] overflow-hidden bg-(--color-surface-raised)">
           <Image src={coverUrl} alt={coverAlt} fill className="object-cover" priority />
         </div>
       )}
 
       {/* Content */}
-      <section className="section-padding bg-[var(--color-background)]">
+      <section className="section-padding bg-(--color-background)">
         <div className="container-site max-w-3xl prose prose-invert prose-lg">
           {/* Rich text rendered as HTML — Lexical serialiser would go here */}
           {project.description && (
-            <p className="text-[var(--color-muted)] text-base leading-relaxed">
+            <p className="text-(--color-muted) text-base leading-relaxed">
               {/* TODO: replace with Lexical rich text renderer */}
               Content loaded from CMS.
             </p>
@@ -108,7 +108,7 @@ export default async function ProjectPage({ params }: PageProps) {
 
       {/* Image gallery */}
       {project.images && project.images.length > 0 && (
-        <section className="section-padding bg-[var(--color-surface)]">
+        <section className="section-padding bg-(--color-surface)">
           <div className="container-site">
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               {project.images.map((item, i) => {
@@ -116,7 +116,7 @@ export default async function ProjectPage({ params }: PageProps) {
                 const url = img && typeof img !== 'string' && img.url ? img.url : null
                 const alt = img && typeof img !== 'string' && img.alt ? img.alt : `${project.title} image ${i + 1}`
                 return url ? (
-                  <div key={i} className="relative h-64 overflow-hidden rounded-[var(--radius-lg)] bg-[var(--color-surface-raised)]">
+                  <div key={i} className="relative h-64 overflow-hidden rounded-(--radius-lg) bg-(--color-surface-raised)">
                     <Image src={url} alt={alt} fill className="object-cover" />
                   </div>
                 ) : null

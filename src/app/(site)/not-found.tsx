@@ -8,10 +8,10 @@ export default function NotFound() {
         <p className="text-6xl font-bold text-gradient mb-4" style={{ fontFamily: 'var(--font-display)' }}>
           404
         </p>
-        <h1 className="text-2xl font-bold text-[var(--color-foreground)] mb-3" style={{ fontFamily: 'var(--font-display)' }}>
+        <h1 className="text-2xl font-bold text-(--color-foreground) mb-3" style={{ fontFamily: 'var(--font-display)' }}>
           Page not found
         </h1>
-        <p className="text-[var(--color-muted)] mb-8">
+        <p className="text-(--color-muted) mb-8">
           The page you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>
         <Button asChild>

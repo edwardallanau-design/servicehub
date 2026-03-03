@@ -31,15 +31,15 @@ export function Footer({
   const cleanName = companyName.replace('.', '')
 
   return (
-    <footer className="border-t border-[var(--color-border)] bg-[var(--color-surface)]">
+    <footer className="border-t border-(--color-border) bg-(--color-surface)">
       <div className="container-site py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-3">
           {/* Brand */}
           <div>
-            <Link href="/" className="inline-block mb-4 font-bold text-lg text-[var(--color-foreground)]" style={{ fontFamily: 'var(--font-display)' }}>
+            <Link href="/" className="inline-block mb-4 font-bold text-lg text-(--color-foreground)" style={{ fontFamily: 'var(--font-display)' }}>
               {cleanName}<span className="text-gradient">.</span>
             </Link>
-            <p className="text-sm text-[var(--color-muted)] leading-relaxed max-w-xs">{tagline}</p>
+            <p className="text-sm text-(--color-muted) leading-relaxed max-w-xs">{tagline}</p>
 
             {/* Social links */}
             {socialLinks && (
@@ -50,7 +50,7 @@ export function Footer({
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="LinkedIn"
-                    className="p-2 rounded-[var(--radius)] border border-[var(--color-border)] text-[var(--color-muted)] hover:text-[var(--color-primary)] hover:border-[var(--color-border-accent)] transition-colors"
+                    className="p-2 rounded-(--radius) border border-(--color-border) text-(--color-muted) hover:text-(--color-primary) hover:border-(--color-border-accent) transition-colors"
                   >
                     <Linkedin size={16} />
                   </a>
@@ -61,7 +61,7 @@ export function Footer({
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="GitHub"
-                    className="p-2 rounded-[var(--radius)] border border-[var(--color-border)] text-[var(--color-muted)] hover:text-[var(--color-primary)] hover:border-[var(--color-border-accent)] transition-colors"
+                    className="p-2 rounded-(--radius) border border-(--color-border) text-(--color-muted) hover:text-(--color-primary) hover:border-(--color-border-accent) transition-colors"
                   >
                     <Github size={16} />
                   </a>
@@ -72,7 +72,7 @@ export function Footer({
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Twitter / X"
-                    className="p-2 rounded-[var(--radius)] border border-[var(--color-border)] text-[var(--color-muted)] hover:text-[var(--color-primary)] hover:border-[var(--color-border-accent)] transition-colors"
+                    className="p-2 rounded-(--radius) border border-(--color-border) text-(--color-muted) hover:text-(--color-primary) hover:border-(--color-border-accent) transition-colors"
                   >
                     <Twitter size={16} />
                   </a>
@@ -83,20 +83,20 @@ export function Footer({
 
           {/* Navigation */}
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-[var(--color-subtle)] mb-4">Navigation</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-(--color-subtle) mb-4">Navigation</p>
             <ul className="space-y-2.5">
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-[var(--color-muted)] hover:text-[var(--color-foreground)] transition-colors"
+                    className="text-sm text-(--color-muted) hover:text-(--color-foreground) transition-colors"
                   >
                     {link.label}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link href="/contact" className="text-sm text-[var(--color-muted)] hover:text-[var(--color-foreground)] transition-colors">
+                <Link href="/contact" className="text-sm text-(--color-muted) hover:text-(--color-foreground) transition-colors">
                   Contact
                 </Link>
               </li>
@@ -105,18 +105,18 @@ export function Footer({
 
           {/* Contact */}
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-[var(--color-subtle)] mb-4">Get in Touch</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-(--color-subtle) mb-4">Get in Touch</p>
             <ul className="space-y-2.5">
               {email && (
                 <li>
-                  <a href={`mailto:${email}`} className="text-sm text-[var(--color-muted)] hover:text-[var(--color-primary)] transition-colors">
+                  <a href={`mailto:${email}`} className="text-sm text-(--color-muted) hover:text-(--color-primary) transition-colors">
                     {email}
                   </a>
                 </li>
               )}
               {phone && (
                 <li>
-                  <a href={`tel:${phone}`} className="text-sm text-[var(--color-muted)] hover:text-[var(--color-foreground)] transition-colors">
+                  <a href={`tel:${phone}`} className="text-sm text-(--color-muted) hover:text-(--color-foreground) transition-colors">
                     {phone}
                   </a>
                 </li>
@@ -126,13 +126,13 @@ export function Footer({
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 pt-6 border-t border-[var(--color-border)] flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-[var(--color-subtle)]">
+        <div className="mt-12 pt-6 border-t border-(--color-border) flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p className="text-xs text-(--color-subtle)">
             © {year} {cleanName}. All rights reserved.
           </p>
-          <p className="text-xs text-[var(--color-subtle)]">
+          <p className="text-xs text-(--color-subtle)">
             Designed &amp; built by{' '}
-            <span className="text-[var(--color-primary)]">{cleanName}.</span>
+            <span className="text-(--color-primary)">{cleanName}.</span>
           </p>
         </div>
       </div>

@@ -11,15 +11,15 @@ export function ServicesPreview({ services }: ServicesPreviewProps) {
   if (!services.length) return null
 
   return (
-    <section className="section-padding bg-[var(--color-background)]">
+    <section className="section-padding bg-(--color-background)">
       <div className="container-site">
         {/* Section header */}
         <div className="max-w-2xl mb-12">
-          <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-3">What we do</p>
-          <h2 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-4" style={{ fontFamily: 'var(--font-display)' }}>
+          <p className="text-xs font-bold uppercase tracking-widest text-(--color-accent) mb-3">What we do</p>
+          <h2 className="text-[length:var(--text-display)] font-bold text-(--color-foreground) mb-4" style={{ fontFamily: 'var(--font-display)' }}>
             Services built for <span className="text-gradient">real results.</span>
           </h2>
-          <p className="text-[var(--color-muted)] leading-relaxed">
+          <p className="text-(--color-muted) leading-relaxed">
             From strategy to launch, we cover every stage of your digital presence.
           </p>
         </div>
@@ -41,7 +41,7 @@ export function ServicesPreview({ services }: ServicesPreviewProps) {
         {/* View all link */}
         <Link
           href="/services"
-          className="inline-flex items-center gap-2 text-sm font-medium text-[var(--color-primary)] hover:gap-3 transition-all duration-200"
+          className="inline-flex items-center gap-2 text-sm font-medium text-(--color-primary) hover:gap-3 transition-all duration-200"
         >
           View all services <ArrowRight size={15} />
         </Link>

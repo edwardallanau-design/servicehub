@@ -26,10 +26,10 @@ export function ProjectCard({ title, client, tagline, tags, coverImage, slug }: 
   return (
     <Link
       href={slug ? `/work/${slug}` : '/work'}
-      className="group relative flex flex-col overflow-hidden rounded-[var(--radius-xl)] border border-[var(--color-border)] bg-[var(--color-surface)] transition-all duration-300 hover:border-[var(--color-border-accent)] hover:-translate-y-1 hover:shadow-xl hover:shadow-black/20"
+      className="group relative flex flex-col overflow-hidden rounded-(--radius-xl) border border-(--color-border) bg-(--color-surface) transition-all duration-300 hover:border-(--color-border-accent) hover:-translate-y-1 hover:shadow-xl hover:shadow-black/20"
     >
       {/* Cover image */}
-      <div className="relative h-52 overflow-hidden bg-[var(--color-surface-raised)]">
+      <div className="relative h-52 overflow-hidden bg-(--color-surface-raised)">
         {imageUrl ? (
           <Image
             src={imageUrl}
@@ -38,25 +38,25 @@ export function ProjectCard({ title, client, tagline, tags, coverImage, slug }: 
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
         ) : (
-          <div className="h-full w-full bg-gradient-to-br from-[var(--color-primary-glow)] to-[var(--color-accent-glow)]" />
+          <div className="h-full w-full bg-gradient-to-br from-(--color-primary-glow) to-(--color-accent-glow)" />
         )}
         {/* Overlay on hover */}
-        <div className="absolute inset-0 bg-[var(--color-primary)]/0 group-hover:bg-[var(--color-primary)]/8 transition-colors duration-300" />
+        <div className="absolute inset-0 bg-(--color-primary)/0 group-hover:bg-(--color-primary)/8 transition-colors duration-300" />
         {/* Arrow icon */}
         <div className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
-          <div className="rounded-full bg-[var(--color-background)]/80 p-1.5">
-            <ArrowUpRight size={14} className="text-[var(--color-primary)]" />
+          <div className="rounded-full bg-(--color-background)/80 p-1.5">
+            <ArrowUpRight size={14} className="text-(--color-primary)" />
           </div>
         </div>
       </div>
 
       {/* Content */}
       <div className="flex flex-col flex-1 p-5">
-        <p className="text-xs font-semibold uppercase tracking-widest text-[var(--color-primary)] mb-1.5">{client}</p>
-        <h3 className="text-base font-bold text-[var(--color-foreground)] mb-2 leading-snug" style={{ fontFamily: 'var(--font-display)' }}>
+        <p className="text-xs font-semibold uppercase tracking-widest text-(--color-primary) mb-1.5">{client}</p>
+        <h3 className="text-base font-bold text-(--color-foreground) mb-2 leading-snug" style={{ fontFamily: 'var(--font-display)' }}>
           {title}
         </h3>
-        {tagline && <p className="text-sm text-[var(--color-muted)] mb-4 flex-1">{tagline}</p>}
+        {tagline && <p className="text-sm text-(--color-muted) mb-4 flex-1">{tagline}</p>}
 
         {/* Tags */}
         {tags && tags.length > 0 && (

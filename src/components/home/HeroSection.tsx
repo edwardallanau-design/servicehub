@@ -20,7 +20,7 @@ export function HeroSection({
   secondaryCta,
 }: HeroSectionProps) {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-[var(--color-background)]">
+    <section className="relative min-h-screen flex items-center overflow-hidden bg-(--color-background)">
       {/* Dot grid background */}
       <div className="absolute inset-0 dot-grid opacity-50" aria-hidden="true" />
 
@@ -39,11 +39,11 @@ export function HeroSection({
           {/* Badge */}
           {badgeText && (
             <div
-              className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-[var(--color-border-accent)] bg-[var(--color-primary-glow)] px-4 py-1.5 mb-8"
+              className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-(--color-border-accent) bg-(--color-primary-glow) px-4 py-1.5 mb-8"
               style={{ animationDelay: '0ms' }}
             >
-              <Sparkles size={13} className="text-[var(--color-primary)]" />
-              <span className="text-xs font-medium text-[var(--color-primary)]">{badgeText}</span>
+              <Sparkles size={13} className="text-(--color-primary)" />
+              <span className="text-xs font-medium text-(--color-primary)">{badgeText}</span>
             </div>
           )}
 
@@ -58,14 +58,14 @@ export function HeroSection({
               animationDelay: '80ms',
             }}
           >
-            <span className="block text-[var(--color-foreground)]">{heading}</span>
+            <span className="block text-(--color-foreground)">{heading}</span>
             <span className="block text-gradient">{headingHighlight}</span>
           </h1>
 
           {/* Subheading */}
           {subheading && (
             <p
-              className="animate-fade-up text-lg text-[var(--color-muted)] mb-10 max-w-2xl leading-relaxed"
+              className="animate-fade-up text-lg text-(--color-muted) mb-10 max-w-2xl leading-relaxed"
               style={{ animationDelay: '180ms' }}
             >
               {subheading}

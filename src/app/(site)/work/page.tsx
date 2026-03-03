@@ -31,21 +31,21 @@ export default async function WorkPage() {
 
   return (
     <>
-      <section className="section-padding bg-[var(--color-surface)]">
+      <section className="section-padding bg-(--color-surface)">
         <div className="container-site max-w-3xl">
           {page?.eyebrow && (
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-4">{page.eyebrow}</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-(--color-accent) mb-4">{page.eyebrow}</p>
           )}
-          <h1 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-4" style={{ fontFamily: 'var(--font-display)' }}>
+          <h1 className="text-[length:var(--text-display)] font-bold text-(--color-foreground) mb-4" style={{ fontFamily: 'var(--font-display)' }}>
             {page?.heading ?? 'Our Work'}
           </h1>
           {page?.subheading && (
-            <p className="text-lg text-[var(--color-muted)] leading-relaxed">{page.subheading}</p>
+            <p className="text-lg text-(--color-muted) leading-relaxed">{page.subheading}</p>
           )}
         </div>
       </section>
 
-      <section className="section-padding bg-[var(--color-background)]">
+      <section className="section-padding bg-(--color-background)">
         <div className="container-site">
           {projects.length > 0 ? (
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -62,7 +62,7 @@ export default async function WorkPage() {
               ))}
             </div>
           ) : (
-            <p className="text-center text-[var(--color-muted)] py-16">Projects coming soon.</p>
+            <p className="text-center text-(--color-muted) py-16">Projects coming soon.</p>
           )}
         </div>
       </section>

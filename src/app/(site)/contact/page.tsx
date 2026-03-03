@@ -27,21 +27,21 @@ export default async function ContactPage() {
 
   return (
     <>
-      <section className="section-padding bg-[var(--color-surface)]">
+      <section className="section-padding bg-(--color-surface)">
         <div className="container-site max-w-3xl">
           {page?.eyebrow && (
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-4">{page.eyebrow}</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-(--color-accent) mb-4">{page.eyebrow}</p>
           )}
-          <h1 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-4" style={{ fontFamily: 'var(--font-display)' }}>
+          <h1 className="text-[length:var(--text-display)] font-bold text-(--color-foreground) mb-4" style={{ fontFamily: 'var(--font-display)' }}>
             {page?.heading ?? "Let's work together."}
           </h1>
           {page?.subheading && (
-            <p className="text-lg text-[var(--color-muted)] leading-relaxed">{page.subheading}</p>
+            <p className="text-lg text-(--color-muted) leading-relaxed">{page.subheading}</p>
           )}
         </div>
       </section>
 
-      <section className="section-padding bg-[var(--color-background)]">
+      <section className="section-padding bg-(--color-background)">
         <div className="container-site">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-5">
             {/* Form */}
@@ -51,39 +51,39 @@ export default async function ContactPage() {
 
             {/* Contact info */}
             <aside className="lg:col-span-2 flex flex-col gap-6">
-              <div className="rounded-[var(--radius-xl)] border border-[var(--color-border)] bg-[var(--color-surface)] p-6">
-                <h3 className="font-bold text-[var(--color-foreground)] mb-5" style={{ fontFamily: 'var(--font-display)' }}>
+              <div className="rounded-(--radius-xl) border border-(--color-border) bg-(--color-surface) p-6">
+                <h3 className="font-bold text-(--color-foreground) mb-5" style={{ fontFamily: 'var(--font-display)' }}>
                   Contact info
                 </h3>
                 <ul className="space-y-4">
                   {contact?.email && (
                     <li className="flex items-start gap-3">
-                      <Mail size={16} className="text-[var(--color-primary)] mt-0.5 shrink-0" />
-                      <a href={`mailto:${contact.email}`} className="text-sm text-[var(--color-muted)] hover:text-[var(--color-primary)] transition-colors break-all">
+                      <Mail size={16} className="text-(--color-primary) mt-0.5 shrink-0" />
+                      <a href={`mailto:${contact.email}`} className="text-sm text-(--color-muted) hover:text-(--color-primary) transition-colors break-all">
                         {contact.email}
                       </a>
                     </li>
                   )}
                   {contact?.phone && (
                     <li className="flex items-start gap-3">
-                      <Phone size={16} className="text-[var(--color-primary)] mt-0.5 shrink-0" />
-                      <a href={`tel:${contact.phone}`} className="text-sm text-[var(--color-muted)] hover:text-[var(--color-foreground)] transition-colors">
+                      <Phone size={16} className="text-(--color-primary) mt-0.5 shrink-0" />
+                      <a href={`tel:${contact.phone}`} className="text-sm text-(--color-muted) hover:text-(--color-foreground) transition-colors">
                         {contact.phone}
                       </a>
                     </li>
                   )}
                   {contact?.address && (
                     <li className="flex items-start gap-3">
-                      <MapPin size={16} className="text-[var(--color-primary)] mt-0.5 shrink-0" />
-                      <span className="text-sm text-[var(--color-muted)] whitespace-pre-wrap">{contact.address}</span>
+                      <MapPin size={16} className="text-(--color-primary) mt-0.5 shrink-0" />
+                      <span className="text-sm text-(--color-muted) whitespace-pre-wrap">{contact.address}</span>
                     </li>
                   )}
                 </ul>
               </div>
 
-              <div className="rounded-[var(--radius-xl)] border border-[var(--color-border-accent)] bg-[var(--color-primary-glow)] p-6">
-                <p className="text-sm font-semibold text-[var(--color-primary)] mb-2">Response time</p>
-                <p className="text-sm text-[var(--color-muted)]">
+              <div className="rounded-(--radius-xl) border border-(--color-border-accent) bg-(--color-primary-glow) p-6">
+                <p className="text-sm font-semibold text-(--color-primary) mb-2">Response time</p>
+                <p className="text-sm text-(--color-muted)">
                   We typically respond to all enquiries within 1–2 business days.
                 </p>
               </div>

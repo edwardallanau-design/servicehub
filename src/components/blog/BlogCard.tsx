@@ -32,10 +32,10 @@ export function BlogCard({ title, excerpt, slug, publishedAt, tags, coverImage }
     : null
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-[var(--radius-xl)] border border-[var(--color-border)] bg-[var(--color-surface)] transition-all duration-300 hover:border-[var(--color-border-accent)] hover:-translate-y-0.5">
+    <article className="group flex flex-col overflow-hidden rounded-(--radius-xl) border border-(--color-border) bg-(--color-surface) transition-all duration-300 hover:border-(--color-border-accent) hover:-translate-y-0.5">
       {/* Cover image */}
       {imageUrl && (
-        <div className="relative h-44 overflow-hidden bg-[var(--color-surface-raised)]">
+        <div className="relative h-44 overflow-hidden bg-(--color-surface-raised)">
           <Image
             src={imageUrl}
             alt={imageAlt}
@@ -57,21 +57,21 @@ export function BlogCard({ title, excerpt, slug, publishedAt, tags, coverImage }
             ) : null,
           )}
           {formattedDate && (
-            <span className="text-xs text-[var(--color-subtle)] ml-auto">{formattedDate}</span>
+            <span className="text-xs text-(--color-subtle) ml-auto">{formattedDate}</span>
           )}
         </div>
 
-        <h3 className="text-base font-bold text-[var(--color-foreground)] mb-2 leading-snug group-hover:text-[var(--color-primary)] transition-colors" style={{ fontFamily: 'var(--font-display)' }}>
+        <h3 className="text-base font-bold text-(--color-foreground) mb-2 leading-snug group-hover:text-(--color-primary) transition-colors" style={{ fontFamily: 'var(--font-display)' }}>
           {slug ? <Link href={`/blog/${slug}`}>{title}</Link> : title}
         </h3>
-        <p className="text-sm text-[var(--color-muted)] mb-4 flex-1 leading-relaxed line-clamp-3">
+        <p className="text-sm text-(--color-muted) mb-4 flex-1 leading-relaxed line-clamp-3">
           {excerpt}
         </p>
 
         {slug && (
           <Link
             href={`/blog/${slug}`}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--color-primary)] hover:gap-2.5 transition-all duration-200"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-(--color-primary) hover:gap-2.5 transition-all duration-200"
           >
             Read more <ArrowRight size={14} />
           </Link>

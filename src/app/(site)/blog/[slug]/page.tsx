@@ -60,9 +60,9 @@ export default async function BlogPostPage({ params }: PageProps) {
   return (
     <article>
       {/* Header */}
-      <section className="section-padding bg-[var(--color-surface)]">
+      <section className="section-padding bg-(--color-surface)">
         <div className="container-site max-w-3xl">
-          <Link href="/blog" className="inline-flex items-center gap-2 text-sm text-[var(--color-muted)] hover:text-[var(--color-foreground)] transition-colors mb-8">
+          <Link href="/blog" className="inline-flex items-center gap-2 text-sm text-(--color-muted) hover:text-(--color-foreground) transition-colors mb-8">
             <ArrowLeft size={14} /> Back to Blog
           </Link>
 
@@ -72,31 +72,31 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
           )}
 
-          <h1 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-4" style={{ fontFamily: 'var(--font-display)' }}>
+          <h1 className="text-[length:var(--text-display)] font-bold text-(--color-foreground) mb-4" style={{ fontFamily: 'var(--font-display)' }}>
             {post.title}
           </h1>
 
           {formattedDate && (
-            <p className="text-sm text-[var(--color-subtle)]">{formattedDate}</p>
+            <p className="text-sm text-(--color-subtle)">{formattedDate}</p>
           )}
         </div>
       </section>
 
       {/* Cover image */}
       {coverUrl && (
-        <div className="relative h-96 overflow-hidden bg-[var(--color-surface-raised)]">
+        <div className="relative h-96 overflow-hidden bg-(--color-surface-raised)">
           <Image src={coverUrl} alt={coverAlt} fill className="object-cover" priority />
         </div>
       )}
 
       {/* Content */}
-      <section className="section-padding bg-[var(--color-background)]">
+      <section className="section-padding bg-(--color-background)">
         <div className="container-site max-w-3xl">
-          <p className="text-lg text-[var(--color-muted)] leading-relaxed mb-8 italic border-l-2 border-[var(--color-border)] pl-4">
+          <p className="text-lg text-(--color-muted) leading-relaxed mb-8 italic border-l-2 border-(--color-border) pl-4">
             {post.excerpt}
           </p>
           {/* TODO: replace with Lexical rich text renderer */}
-          <p className="text-[var(--color-muted)]">Full article content loaded from CMS.</p>
+          <p className="text-(--color-muted)">Full article content loaded from CMS.</p>
         </div>
       </section>
     </article>

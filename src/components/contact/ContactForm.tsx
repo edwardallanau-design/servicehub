@@ -16,12 +16,12 @@ export function ContactForm() {
 
   if (state.status === 'success') {
     return (
-      <div className="flex flex-col items-center justify-center rounded-[var(--radius-xl)] border border-[var(--color-border)] bg-[var(--color-surface)] p-10 text-center gap-4">
-        <CheckCircle2 size={40} className="text-[var(--color-accent)]" />
-        <h3 className="text-lg font-bold text-[var(--color-foreground)]" style={{ fontFamily: 'var(--font-display)' }}>
+      <div className="flex flex-col items-center justify-center rounded-(--radius-xl) border border-(--color-border) bg-(--color-surface) p-10 text-center gap-4">
+        <CheckCircle2 size={40} className="text-(--color-accent)" />
+        <h3 className="text-lg font-bold text-(--color-foreground)" style={{ fontFamily: 'var(--font-display)' }}>
           Message sent!
         </h3>
-        <p className="text-sm text-[var(--color-muted)] max-w-sm">{state.message}</p>
+        <p className="text-sm text-(--color-muted) max-w-sm">{state.message}</p>
       </div>
     )
   }
@@ -30,7 +30,7 @@ export function ContactForm() {
     <form action={formAction} noValidate className="flex flex-col gap-5">
       {/* Global error */}
       {state.status === 'error' && state.message && (
-        <div className="flex items-center gap-2 rounded-[var(--radius)] border border-red-800/50 bg-red-900/20 px-4 py-3 text-sm text-red-400">
+        <div className="flex items-center gap-2 rounded-(--radius) border border-red-800/50 bg-red-900/20 px-4 py-3 text-sm text-red-400">
           <AlertCircle size={15} />
           {state.message}
         </div>

@@ -32,26 +32,26 @@ export default async function AboutPage() {
   return (
     <>
       {/* Page header */}
-      <section className="section-padding bg-[var(--color-surface)]">
+      <section className="section-padding bg-(--color-surface)">
         <div className="container-site max-w-3xl">
           {page?.eyebrow && (
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-4">{page.eyebrow}</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-(--color-accent) mb-4">{page.eyebrow}</p>
           )}
-          <h1 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)] mb-4" style={{ fontFamily: 'var(--font-display)' }}>
+          <h1 className="text-[length:var(--text-display)] font-bold text-(--color-foreground) mb-4" style={{ fontFamily: 'var(--font-display)' }}>
             {page?.heading ?? 'We are bitsandbytes.'}
           </h1>
           {page?.subheading && (
-            <p className="text-lg text-[var(--color-muted)] leading-relaxed">{page.subheading}</p>
+            <p className="text-lg text-(--color-muted) leading-relaxed">{page.subheading}</p>
           )}
         </div>
       </section>
 
       {/* Mission */}
       {page?.mission && (
-        <section className="section-padding bg-[var(--color-background)]">
+        <section className="section-padding bg-(--color-background)">
           <div className="container-site max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-4">Our mission</p>
-            <blockquote className="border-l-2 border-[var(--color-primary)] pl-6 text-xl text-[var(--color-foreground)] leading-relaxed font-medium" style={{ fontFamily: 'var(--font-display)' }}>
+            <p className="text-xs font-bold uppercase tracking-widest text-(--color-accent) mb-4">Our mission</p>
+            <blockquote className="border-l-2 border-(--color-primary) pl-6 text-xl text-(--color-foreground) leading-relaxed font-medium" style={{ fontFamily: 'var(--font-display)' }}>
               &ldquo;{page.mission}&rdquo;
             </blockquote>
           </div>
@@ -60,11 +60,11 @@ export default async function AboutPage() {
 
       {/* Team */}
       {team.length > 0 && (
-        <section className="section-padding bg-[var(--color-surface)]">
+        <section className="section-padding bg-(--color-surface)">
           <div className="container-site">
             <div className="mb-12">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-accent)] mb-3">The team</p>
-              <h2 className="text-[var(--text-display)] font-bold text-[var(--color-foreground)]" style={{ fontFamily: 'var(--font-display)' }}>
+              <p className="text-xs font-bold uppercase tracking-widest text-(--color-accent) mb-3">The team</p>
+              <h2 className="text-[length:var(--text-display)] font-bold text-(--color-foreground)" style={{ fontFamily: 'var(--font-display)' }}>
                 {page?.teamHeading ?? 'The people behind the pixels.'}
               </h2>
             </div>

@@ -22,12 +22,12 @@ export function Header({ navLinks, companyName = 'bitsandbytes.' }: HeaderProps)
   const pathname = usePathname()
 
   return (
-    <header className="fixed top-0 inset-x-0 z-50 border-b border-[var(--color-border)] bg-[var(--color-background)]/80 backdrop-blur-md">
+    <header className="fixed top-0 inset-x-0 z-50 border-b border-(--color-border) bg-(--color-background)/80 backdrop-blur-md">
       <div className="container-site flex h-16 items-center justify-between">
         {/* Logo */}
         <Link
           href="/"
-          className="font-display text-lg font-bold tracking-tight text-[var(--color-foreground)] hover:text-[var(--color-primary)] transition-colors"
+          className="font-display text-lg font-bold tracking-tight text-(--color-foreground) hover:text-(--color-primary) transition-colors"
           style={{ fontFamily: 'var(--font-display)' }}
         >
           <span>{companyName.replace('.', '')}</span>
@@ -41,10 +41,10 @@ export function Header({ navLinks, companyName = 'bitsandbytes.' }: HeaderProps)
               key={link.href}
               href={link.href}
               className={cn(
-                'text-sm font-medium transition-colors hover:text-[var(--color-foreground)]',
+                'text-sm font-medium transition-colors hover:text-(--color-foreground)',
                 pathname === link.href
-                  ? 'text-[var(--color-foreground)]'
-                  : 'text-[var(--color-muted)]',
+                  ? 'text-(--color-foreground)'
+                  : 'text-(--color-muted)',
               )}
             >
               {link.label}
@@ -61,7 +61,7 @@ export function Header({ navLinks, companyName = 'bitsandbytes.' }: HeaderProps)
 
         {/* Mobile hamburger */}
         <button
-          className="md:hidden p-2 text-[var(--color-muted)] hover:text-[var(--color-foreground)] transition-colors"
+          className="md:hidden p-2 text-(--color-muted) hover:text-(--color-foreground) transition-colors"
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={mobileOpen}
@@ -72,7 +72,7 @@ export function Header({ navLinks, companyName = 'bitsandbytes.' }: HeaderProps)
 
       {/* Mobile drawer */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-[var(--color-border)] bg-[var(--color-surface)]">
+        <div className="md:hidden border-t border-(--color-border) bg-(--color-surface)">
           <nav className="container-site flex flex-col gap-1 py-4" aria-label="Mobile navigation">
             {navLinks.map((link) => (
               <Link
@@ -80,10 +80,10 @@ export function Header({ navLinks, companyName = 'bitsandbytes.' }: HeaderProps)
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
                 className={cn(
-                  'rounded-[var(--radius)] px-3 py-2.5 text-sm font-medium transition-colors',
+                  'rounded-(--radius) px-3 py-2.5 text-sm font-medium transition-colors',
                   pathname === link.href
-                    ? 'bg-[var(--color-surface-raised)] text-[var(--color-foreground)]'
-                    : 'text-[var(--color-muted)] hover:bg-[var(--color-surface-raised)] hover:text-[var(--color-foreground)]',
+                    ? 'bg-(--color-surface-raised) text-(--color-foreground)'
+                    : 'text-(--color-muted) hover:bg-(--color-surface-raised) hover:text-(--color-foreground)',
                 )}
               >
                 {link.label}
